@@ -65,7 +65,7 @@ Application
 * SQLite support
 * SQLite schema generation from user records
 * QtTest-based test suite
-* Apache-2.0 licensed
+* CCARRL-1.0 licensed
 
 
 ## Documentation
