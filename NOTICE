@@ -5,10 +5,9 @@ Copyright © 2026 Florian Foz - Ligarum
 Ligarium is a C++/Qt 6 library for mapping C++ records to SQL databases
 and defining relationships between persistent records.
 
-This project is licensed under the Apache License, Version 2.0.
-You may obtain a copy of the License at:
-
-https://www.apache.org/licenses/LICENSE-2.0
+This project is licensed under CCARRL 1.0, which governs 
+redistribution, source-code disclosure and reserved AI-related uses. 
+Mandatory legal rights, statutory exceptions, user rights and third-party licences remain unaffected
 
 Unless required by applicable law or agreed to in writing, software
 distributed under the License is distributed on an "AS IS" BASIS,
