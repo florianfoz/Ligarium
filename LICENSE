@@ -463,7 +463,15 @@ i. authorised subcontractors or recipients.
 
 # APPENDIX A — PROJECT NOTICE
 
-> This project is distributed under CCARRL 1.0, a custom licence combining a software permission subject to reciprocity obligations with a reservation of certain artificial-intelligence-related uses. The conditions for redistribution and, in the cases specified, making Corresponding Source Code available are set out in Part I. Certain acts of reproduction, extraction, text and data mining, corpus creation and use of protected content for training or adapting AI systems are reserved within the limits of Part II. Mandatory rights, statutory exceptions and limitations, users’ independent rights and third-party component licences remain applicable. The complete Licence text and Project Notice govern.
+This project is licensed under CCARRL 1.0, which governs 
+redistribution, source-code disclosure and reserved AI-related uses. 
+Mandatory legal rights, statutory exceptions, user rights and third-party licences remain unaffected
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 
 ---
 
