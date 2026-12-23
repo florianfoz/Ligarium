@@ -284,6 +284,6 @@ The API may evolve, particularly around relationship handling, polymorphic relat
 
 ## License
 
-Ligarium is licensed under the Apache License 2.0.
+Ligarium is licensed under the CCARRL-1.0.
 
 See [LICENSE](LICENSE) for details.
